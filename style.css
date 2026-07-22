@@ -676,3 +676,12 @@ a {
     font-size: 34px;
   }
 }
+.goods-card-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 15px;
+  margin-bottom: 16px;
+  background: linear-gradient(135deg, #ead8f5, #fff4d7);
+}
