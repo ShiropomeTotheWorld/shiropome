@@ -685,3 +685,67 @@ a {
   margin-bottom: 16px;
   background: linear-gradient(135deg, #ead8f5, #fff4d7);
 }
+.world-grid {
+  width: min(1200px, 100%);
+  margin: 42px auto 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  text-align: left;
+}
+
+.world-card {
+  overflow: hidden;
+  border-radius: 22px;
+  background: rgba(32, 13, 45, 0.76);
+  border: 1px solid rgba(255, 235, 180, 0.26);
+  box-shadow: 0 18px 55px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.world-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 26px 70px rgba(0, 0, 0, 0.4);
+}
+
+.world-card-image {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.world-card-text {
+  padding: 16px 18px 20px;
+}
+
+.world-card-text span {
+  color: var(--gold);
+  font-family: "Playfair Display", serif;
+  font-size: 14px;
+  letter-spacing: 0.14em;
+}
+
+.world-card-text h3 {
+  margin: 5px 0 0;
+  color: white;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+@media (max-width: 1000px) {
+  .world-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .world-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .world-card-image {
+    height: 220px;
+  }
+}
